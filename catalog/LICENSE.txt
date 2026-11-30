@@ -1,0 +1,7 @@
+This release includes television metadata from TVmaze (https://www.tvmaze.com/).
+TVmaze API data and its adapted catalog fields are shared under Creative Commons Attribution-ShareAlike 4.0.
+Licensing terms: https://www.tvmaze.com/api#licensing
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Changes include selecting fields, adding local identifiers, normalizing data, and deriving compact representations.
+Referenced artwork is owned by its respective rights holders.
+Text vectors were generated with multilingual-e5-small (https://huggingface.co/intfloat/multilingual-e5-small).
